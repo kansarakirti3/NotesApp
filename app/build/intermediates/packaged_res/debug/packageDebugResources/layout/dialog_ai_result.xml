@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_ai_dialog_card"
+    android:paddingHorizontal="16dp"
+    android:paddingVertical="14dp">
+
+    <!-- Top Right Close Button -->
+    <TextView
+        android:id="@+id/btn_ai_close"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentTop="true"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center"
+        android:text="✕"
+        android:textColor="#9CA3AF"
+        android:textSize="17sp"
+        android:textStyle="bold" />
+
+    <!-- Header Section -->
+    <LinearLayout
+        android:id="@+id/layout_ai_header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_toStartOf="@id/btn_ai_close"
+        android:orientation="vertical"
+        android:layout_marginBottom="8dp">
+
+        <!-- Main Heading -->
+        <TextView
+            android:id="@+id/tv_ai_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="✨ EXECUTIVE SUMMARY"
+            android:textColor="#C084FC"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="2dp"/>
+
+        <!-- Subtitle Badge -->
+        <TextView
+            android:id="@+id/tv_ai_subtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="⚡ GENERATED IN RECORD TIME • POWERED BY AI"
+            android:textColor="#60A5FA"
+            android:textSize="9.5sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.03"/>
+    </LinearLayout>
+
+    <!-- Scrollable Content Box -->
+    <ScrollView
+        android:id="@+id/scroll_ai_content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/layout_ai_header"
+        android:layout_marginBottom="12dp"
+        android:background="@drawable/bg_ai_content_box">
+
+        <TextView
+            android:id="@+id/tv_ai_result_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#F8FAFC"
+            android:textSize="13sp"
+            android:lineSpacingExtra="2dp"
+            android:textIsSelectable="true"
+            android:fontFamily="sans-serif"/>
+    </ScrollView>
+
+    <!-- Action Buttons Row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/scroll_ai_content"
+        android:orientation="horizontal"
+        android:gravity="end|center_vertical">
+
+        <!-- Copy Option -->
+        <TextView
+            android:id="@+id/btn_ai_copy"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:gravity="center"
+            android:paddingHorizontal="14dp"
+            android:text="📋 Copy"
+            android:textColor="#E9D5FF"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:background="?attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true"
+            android:layout_marginEnd="8dp"/>
+
+        <!-- Primary Insert Option -->
+        <TextView
+            android:id="@+id/btn_ai_insert"
+            android:layout_width="0dp"
+            android:layout_height="38dp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:background="@drawable/bg_ai_button"
+            android:text="✨ Add to Note"
+            android:textColor="#FFFFFF"
+            android:textSize="13.5sp"
+            android:textStyle="bold"
+            android:clickable="true"
+            android:focusable="true"
+            android:elevation="2dp"/>
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,882 @@
+[
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_tag_menu.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_tag_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_3d_input_box.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_3d_input_box.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_star_gold.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_star_gold.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_undo.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_undo.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_item_move_folder_row.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\item_move_folder_row.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_arrow_back.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_arrow_back.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_mic.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_mic.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_todo_checkbox_checked.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_todo_checkbox_checked.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\color_nav_item_color_state.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\color\\nav_item_color_state.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_layout_add_note_bottom_sheet.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\layout_add_note_bottom_sheet.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_tool_eraser.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_tool_eraser.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_pdf_badge.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_pdf_badge.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_option_box_purple.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_option_box_purple.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_dialog_lock_note.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\dialog_lock_note.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_circle_dark_grey_large.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_circle_dark_grey_large.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\menu_menu_main.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\menu\\menu_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_palette.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_palette.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_settings_menu.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_settings_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_tag_outline.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_tag_outline.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_fmt_seg_left_yellow.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_fmt_seg_left_yellow.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_item_note.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\item_note.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_note.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_note.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_todo_dropdown.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_todo_dropdown.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\menu_menu_bottom_nav.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\menu\\menu_bottom_nav.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\xml_widget_note_info.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\xml\\widget_note_info.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_bottom_nav.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_bottom_nav.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_dialog_ai_result.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\dialog_ai_result.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_draw_idea_logo.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_draw_idea_logo.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_tool_thin.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_tool_thin.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_check.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_check.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_empty_trash_illustration.jpg.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\empty_trash_illustration.jpg"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_app_logo.jpg.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\app_logo.jpg"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_search.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_search.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_paperclip.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_paperclip.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_dialog_drawing_color_picker.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\dialog_drawing_color_picker.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_rounded_input.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_rounded_input.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_circle_fill.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_circle_fill.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\color_chip_stroke_color.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\color\\chip_stroke_color.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_dialog_create_folder.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\dialog_create_folder.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_layout_bottom_sheet_more.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\layout_bottom_sheet_more.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_format_list_bulleted.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_format_list_bulleted.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_fmt_seg_mid_yellow.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_fmt_seg_mid_yellow.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_share.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_share.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\xml_file_paths.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\xml\\file_paths.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_unlock_outline.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_unlock_outline.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_fmt_color_white_circle.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_fmt_color_white_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_layout_bottom_sheet_voice_record.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\layout_bottom_sheet_voice_record.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_3d_chip_bevel.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_3d_chip_bevel.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_btn_create_orange.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_btn_create_orange.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_card_mic.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_card_mic.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_sheet_item.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_sheet_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_item_nav_folder.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\item_nav_folder.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_ai_button.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_ai_button.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_circle_dark_grey.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_circle_dark_grey.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_ai_dialog_card.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_ai_dialog_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_color_tab_selected.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_color_tab_selected.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_todo_checkbox_unchecked.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_todo_checkbox_unchecked.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_reminder_calendar.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_reminder_calendar.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_launcher.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_close_menu.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_close_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_align_right.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_align_right.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_btn_create_yellow.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_btn_create_yellow.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_dot_circle.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_dot_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_bottom_sheet_notebooks.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\bottom_sheet_notebooks.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_delete.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_delete.xml"
+    },
+    {
+        "merged": "com.example.notesapp-debug-5:/layout_activity_about.xml.flat",
+        "source": "com.example.notesapp-main-7:/layout/activity_about.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_color_tab_container.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_color_tab_container.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_layout_add_todo_sheet.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\layout_add_todo_sheet.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_tool_thick.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_tool_thick.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_todo_card.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_todo_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_pin_menu.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_pin_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_pin_box_unselected.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_pin_box_unselected.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_all_notes_card.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_all_notes_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_card_star.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_card_star.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_restore.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_restore.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_sparkle_ai.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_sparkle_ai.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_bottom_sheet_share.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\bottom_sheet_share.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_3d_floating_bottom_nav.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_3d_floating_bottom_nav.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_layout_bottom_sheet_text_format.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\layout_bottom_sheet_text_format.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_todo_star_filled.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_todo_star_filled.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_add_check.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_add_check.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_database.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_database.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_sort_menu.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_sort_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_note.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_note.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_voice_sheet.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_voice_sheet.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_splash_image.png.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\splash_image.png"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_circle_yellow_large.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_circle_yellow_large.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_todo_input_field.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_todo_input_field.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_audio_saved_toast.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_audio_saved_toast.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_export_selected_multi.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_export_selected_multi.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_dialog_pdf_ready.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\dialog_pdf_ready.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_check_circle.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_check_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_location.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_location.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_widget_note.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_widget_note.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_ai_content_box.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_ai_content_box.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_radio_selected_yellow.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_radio_selected_yellow.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_layout_bottom_sheet_drawing.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\layout_bottom_sheet_drawing.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_chip_flat.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_chip_flat.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_aa_icon_ring.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_aa_icon_ring.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_dialog_youtube_import.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\dialog_youtube_import.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_layout_side_drawer.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\layout_side_drawer.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_align_justify.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_align_justify.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_note_page_yellow.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_note_page_yellow.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_btn_cancel.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_btn_cancel.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_tool_color_palette.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_tool_color_palette.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_pin_toolbar.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_pin_toolbar.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_todo_star.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_todo_star.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_dialog_note_more_options.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\dialog_note_more_options.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_terms_doc.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_terms_doc.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_widget_note.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\widget_note.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_widget_note_list_item.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\widget_note_list_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_dialog_folder_options.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\dialog_folder_options.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_fmt_color_yellow_circle.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_fmt_color_yellow_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_input_folder_name.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_input_folder_name.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_fmt_btn_dark_rounded.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_fmt_btn_dark_rounded.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_export_current.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_export_current.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_todos_group_card.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_todos_group_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_3d_bevel_button.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_3d_bevel_button.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_dialog_export_pdf.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\dialog_export_pdf.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_folder_yellow.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_folder_yellow.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_dialog_unlock_note.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\dialog_unlock_note.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_dialog_delete_folder.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\dialog_delete_folder.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_color_tab_unselected.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_color_tab_unselected.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_option_box_neutral.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_option_box_neutral.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_bottom_sheet.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_bottom_sheet.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_activity_image_preview.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\activity_image_preview.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_edit_rename.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_edit_rename.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_card_pin.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_card_pin.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_widget_scrollbar.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_widget_scrollbar.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_layout_notebooks_sheet.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\layout_notebooks_sheet.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_bottom_sheet_dark.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_bottom_sheet_dark.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bottom_sheet_rounded_bg.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bottom_sheet_rounded_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_format_list_numbered.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_format_list_numbered.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_fmt_card_unselected.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_fmt_card_unselected.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_activity_permission.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\activity_permission.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_note_item.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\note_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_tool_color_wheel.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_tool_color_wheel.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_hamburger.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_hamburger.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_radio_selected_orange.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_radio_selected_orange.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_view_grid_menu.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_view_grid_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_all_notes_menu.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_all_notes_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_3d_bevel_card.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_3d_bevel_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_dialog_rounded.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_dialog_rounded.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_more_vert.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_more_vert.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_item_pinned_note_card.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\item_pinned_note_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_pencil_custom.png.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_pencil_custom.png"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_align_center.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_align_center.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_export_pdf_menu.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_export_pdf_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_pencil_sketch.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_pencil_sketch.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_export_all_stack.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_export_all_stack.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_activity_about.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\activity_about.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_handle_pill.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_handle_pill.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_search.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_search.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_move_link.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_move_link.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_layout_dialog_audio_options.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\layout_dialog_audio_options.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_fmt_pill_yellow.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_fmt_pill_yellow.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_fmt_seg_right_yellow.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_fmt_seg_right_yellow.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_folder_menu.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_folder_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_dialog_sort_by.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\dialog_sort_by.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_item_all_note_row.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\item_all_note_row.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_todo_item.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\todo_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_audio_card.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_audio_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_fmt_card_selected.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_fmt_card_selected.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_add.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_add.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_check_box_menu.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_check_box_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_one_ui_sheet.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_one_ui_sheet.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_3d_bevel_todo.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_3d_bevel_todo.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_notebook.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_notebook.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_delete_menu.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_delete_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_camera.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_camera.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_tool_pen.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_tool_pen.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_download.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_download.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_share_arrow.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_share_arrow.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_dialog_move_to_folder.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\dialog_move_to_folder.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_placeholder_cartoon.png.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_placeholder_cartoon.png"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_dark_mode_menu.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_dark_mode_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_item_notebook.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\item_notebook.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_item_home_folder_card.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\item_home_folder_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_layout_locked_success_toast.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\layout_locked_success_toast.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_tool_marker.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_tool_marker.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_activity_all_notes.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\activity_all_notes.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_todo_bell.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_todo_bell.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_checklist_menu.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_checklist_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_activity_licenses.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\activity_licenses.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_pin_box_selected.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_pin_box_selected.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_radio_unselected.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_radio_unselected.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_stop_square_white.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_stop_square_white.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_dialog_ai_processing.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\dialog_ai_processing.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_dialog_saving_spinner.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\dialog_saving_spinner.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_info_circle.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_info_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_activity_add_edit_note.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\activity_add_edit_note.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_activity_settings.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\activity_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_todo.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_todo.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_purple_fab.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_purple_fab.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_copyright.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_copyright.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_add_to_home.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_add_to_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_draw_tool_selected_pill.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_draw_tool_selected_pill.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_selector_todo_checkbox.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\selector_todo_checkbox.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_circle_purple_large.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_circle_purple_large.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_lock_menu.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_lock_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_edit.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_edit.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_3d_nav_active_indicator.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_3d_nav_active_indicator.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\layout_activity_recently_deleted.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\activity_recently_deleted.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_ai_pill_btn.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_ai_pill_btn.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_export_pdf.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_export_pdf.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_copy.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_copy.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_fmt_list_container.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_fmt_list_container.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_chevron_right.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_chevron_right.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_lock_outline.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_lock_outline.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_bookmark.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_bookmark.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_ai_container.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_ai_container.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_note_doc_purple.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_note_doc_purple.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_btn_create_purple.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_btn_create_purple.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_draw_nav_selected.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_draw_nav_selected.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_bg_circle_outline.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\bg_circle_outline.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_align_left.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_align_left.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_star_menu.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_star_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-debug-5:\\drawable_ic_eyedropper.xml.flat",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\drawable\\ic_eyedropper.xml"
+    }
+]

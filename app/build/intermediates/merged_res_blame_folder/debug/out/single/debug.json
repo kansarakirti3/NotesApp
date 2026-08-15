@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "com.example.notesapp-merged_res-4:/layout_activity_add_edit_note.xml.flat",
+        "source": "com.example.notesapp-main-6:/layout/activity_add_edit_note.xml"
+    },
+    {
+        "merged": "com.example.notesapp-merged_res-4:/layout_layout_add_note_bottom_sheet.xml.flat",
+        "source": "com.example.notesapp-main-6:/layout/layout_add_note_bottom_sheet.xml"
+    },
+    {
+        "merged": "com.example.notesapp-merged_res-4:/layout_item_note.xml.flat",
+        "source": "com.example.notesapp-main-6:/layout/item_note.xml"
+    },
+    {
+        "merged": "com.example.notesapp-merged_res-4:/drawable_bg_rounded_input.xml.flat",
+        "source": "com.example.notesapp-main-6:/drawable/bg_rounded_input.xml"
+    },
+    {
+        "merged": "com.example.notesapp-merged_res-4:/layout_activity_main.xml.flat",
+        "source": "com.example.notesapp-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.notesapp-merged_res-4:/layout_note_item.xml.flat",
+        "source": "com.example.notesapp-main-6:/layout/note_item.xml"
+    }
+]

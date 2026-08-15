@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/card_view_todo"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="4dp"
+    android:layout_marginVertical="4dp"
+    app:cardElevation="0dp"
+    app:cardMaxElevation="12dp"
+    android:translationZ="3dp"
+    app:cardCornerRadius="14dp"
+    app:strokeWidth="0dp"
+    app:cardBackgroundColor="@android:color/transparent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="16dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="18dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:background="@drawable/bg_3d_bevel_todo"
+        android:clickable="true"
+        android:focusable="true">
+
+        <!-- Select Mode Checkbox (visible only in edit/select mode) -->
+        <CheckBox
+            android:id="@+id/checkbox_select"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:button="@null"
+            android:background="@drawable/selector_todo_checkbox"
+            android:minWidth="0dp"
+            android:minHeight="0dp"
+            android:visibility="gone"/>
+
+        <!-- Completion Checkbox (visible in normal mode) -->
+        <CheckBox
+            android:id="@+id/checkbox_todo"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:button="@null"
+            android:background="@drawable/selector_todo_checkbox"
+            android:minWidth="0dp"
+            android:minHeight="0dp"/>
+
+        <TextView
+            android:id="@+id/tv_todo_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="14dp"
+            android:textColor="@color/white"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:text="To-do item" />
+
+        <!-- Star Icon (visible in normal mode) -->
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/btn_star_todo"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_todo_star"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"/>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
+
+
+

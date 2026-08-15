@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="28dp"
+    android:height="28dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Dark blue pen cap & body -->
+    <path
+        android:fillColor="#2B4C7E"
+        android:pathData="M17.5,1.5 C19,0 21.5,0 23,1.5 C24.5,3 24.5,5.5 23,7 L10.5,19.5 L5,14 Z" />
+    <!-- Golden accent band -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M15.5,5.5 L18.5,8.5 L17,10 L14,7 Z" />
+    <!-- Golden pen clip with ball end -->
+    <path
+        android:strokeColor="#FFD54F"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M20,4.5 C22,9 20,13 18,14" />
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M18,14 a1.2,1.2 0 1,0 0,2.4 a1.2,1.2 0 1,0 0,-2.4" />
+    <!-- Golden fountain pen nib -->
+    <path
+        android:fillColor="#FFE082"
+        android:pathData="M5,14 L10.5,19.5 L3.5,22.5 L1,20 Z" />
+    <!-- Black breather hole dot on nib -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M5.2,17.2 a0.8,0.8 0 1,0 0,1.6 a0.8,0.8 0 1,0 0,-1.6" />
+    <!-- Black ink stroke line at bottom -->
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M1,23.5 C4,22 8,24 12,23.5" />
+    <!-- Crisp black outlines -->
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000"
+        android:pathData="M17.5,1.5 C19,0 21.5,0 23,1.5 C24.5,3 24.5,5.5 23,7 L10.5,19.5 L3.5,22.5 L1,20 Z" />
+</vector>

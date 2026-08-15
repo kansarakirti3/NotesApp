@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="300dp"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="28dp"
+    android:background="@drawable/bg_ai_dialog_card">
+
+    <!-- Magical Animation Spinner -->
+    <ProgressBar
+        android:id="@+id/pb_ai_processing"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:indeterminate="true"
+        android:indeterminateTint="#C084FC"
+        android:layout_marginBottom="20dp" />
+
+    <!-- Unique Magical Title -->
+    <TextView
+        android:id="@+id/tv_ai_processing_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="✨ Sparking Creative Magic..."
+        android:textColor="#FFFFFF"
+        android:textSize="19sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- Engaging Subtitle -->
+    <TextView
+        android:id="@+id/tv_ai_processing_subtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Harnessing neural processing..."
+        android:textColor="#A78BFA"
+        android:textSize="14sp"
+        android:gravity="center"/>
+
+</LinearLayout>

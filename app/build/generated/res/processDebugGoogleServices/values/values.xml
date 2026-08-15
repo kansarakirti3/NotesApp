@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">153498656921</string>
+    <string name="google_api_key" translatable="false">AIzaSyAbTi-K6ol-POQHzSWrzQgXPxlZimugLwI</string>
+    <string name="google_app_id" translatable="false">1:153498656921:android:d993e7997853ccebad1808</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyAbTi-K6ol-POQHzSWrzQgXPxlZimugLwI</string>
+    <string name="google_storage_bucket" translatable="false">notesapp-3eba3.firebasestorage.app</string>
+    <string name="project_id" translatable="false">notesapp-3eba3</string>
+</resources>

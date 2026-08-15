@@ -1,0 +1,787 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/drawer_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/dark_bg"
+    tools:context=".MainActivity">
+
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/dark_bg">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@+id/app_bar_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/dark_bg"
+        app:elevation="0dp">
+
+        <!-- 1. Samsung One UI Centered Title & Count -->
+        <LinearLayout
+            android:id="@+id/layout_oneui_title_section"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:paddingTop="20dp"
+            android:paddingBottom="10dp">
+
+            <TextView
+                android:id="@+id/tv_one_ui_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Notes"
+                android:textColor="@color/white"
+                android:textSize="30sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tv_one_ui_subtitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="0 notes"
+                android:textColor="@color/text_hint"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <!-- 2. Action Toolbar Row: [ ≡ | 🔍 Search... | ⋮ ] -->
+        <LinearLayout
+            android:id="@+id/layout_action_toolbar_row"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="12dp"
+            android:layout_marginBottom="8dp">
+
+            <!-- Hamburger Drawer Menu Button -->
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/btn_top_hamburger"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:src="@drawable/ic_hamburger"
+                android:padding="8dp"
+                app:tint="@color/white"
+                android:clickable="true"
+                android:focusable="true"/>
+
+            <!-- Inline Search Bar Input -->
+            <LinearLayout
+                android:id="@+id/layout_inline_search"
+                android:layout_width="0dp"
+                android:layout_height="38dp"
+                android:layout_weight="1"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="@drawable/bg_search"
+                android:paddingHorizontal="12dp"
+                android:layout_marginHorizontal="8dp">
+
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:src="@drawable/ic_search"
+                    app:tint="#A0A0A0"/>
+
+                <EditText
+                    android:id="@+id/et_home_search_bar"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:hint="Search..."
+                    android:textColorHint="@color/text_hint"
+                    android:textColor="@color/white"
+                    android:textSize="14sp"
+                    android:background="@null"
+                    android:layout_marginStart="8dp"
+                    android:imeOptions="actionSearch"
+                    android:singleLine="true"/>
+            </LinearLayout>
+
+            <!-- PDF Export Button -->
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/btn_top_pdf_export"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:src="@drawable/ic_export_pdf_menu"
+                android:padding="7dp"
+                app:tint="@color/white"
+                android:clickable="true"
+                android:focusable="true"
+                android:tooltipText="Export Notes to PDF"
+                android:contentDescription="Export PDF"/>
+
+            <!-- Notes Overflow Options Menu Button -->
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/btn_top_overflow"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:src="@drawable/ic_more_vert"
+                android:padding="8dp"
+                app:tint="@color/white"
+                android:clickable="true"
+                android:focusable="true"/>
+
+            <!-- Todo Tab 3-dot overflow -->
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/btn_todo_overflow"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:src="@drawable/ic_more_vert"
+                android:padding="8dp"
+                app:tint="@color/white"
+                android:clickable="true"
+                android:focusable="true"
+                android:visibility="gone"/>
+        </LinearLayout>
+
+        <!-- 3. Todo Select Mode Header (shown inside AppBar when Edit is clicked) -->
+        <RelativeLayout
+            android:id="@+id/layout_todo_select_header"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:paddingHorizontal="4dp"
+            android:visibility="gone"
+            android:gravity="center_vertical">
+            <TextView
+                android:id="@+id/btn_todo_cancel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cancel"
+                android:textColor="#A855F7"
+                android:textSize="16sp"
+                android:padding="10dp"
+                android:layout_alignParentStart="true"
+                android:layout_centerVertical="true"
+                android:clickable="true"
+                android:focusable="true"
+                android:background="?attr/selectableItemBackground"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Select Items"
+                android:textColor="@color/white"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:layout_centerInParent="true"/>
+            <TextView
+                android:id="@+id/btn_todo_select_all"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Select All"
+                android:textColor="#A855F7"
+                android:textSize="16sp"
+                android:padding="10dp"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:clickable="true"
+                android:focusable="true"
+                android:background="?attr/selectableItemBackground"/>
+        </RelativeLayout>
+
+        <!-- 4. Note Long-Press Select Mode Header -->
+        <RelativeLayout
+            android:id="@+id/layout_note_select_header"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:paddingHorizontal="4dp"
+            android:visibility="gone"
+            android:gravity="center_vertical">
+            <!-- Cancel (left) -->
+            <TextView
+                android:id="@+id/btn_note_cancel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cancel"
+                android:textColor="#A855F7"
+                android:textSize="16sp"
+                android:padding="10dp"
+                android:layout_alignParentStart="true"
+                android:layout_centerVertical="true"
+                android:clickable="true"
+                android:focusable="true"
+                android:background="?attr/selectableItemBackground"/>
+            <!-- Selected count (next to Cancel) -->
+            <TextView
+                android:id="@+id/tv_note_selected_count"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Selected Items"
+                android:textColor="@color/white"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_toEndOf="@id/btn_note_cancel"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="4dp"/>
+            <!-- Select All / Deselect All (right) -->
+            <TextView
+                android:id="@+id/btn_note_select_all"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Select All"
+                android:textColor="#A855F7"
+                android:textSize="16sp"
+                android:padding="10dp"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:clickable="true"
+                android:focusable="true"
+                android:background="?attr/selectableItemBackground"/>
+        </RelativeLayout>
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:visibility="gone"
+            app:title="" />
+
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <!-- Main Content -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <androidx.core.widget.NestedScrollView
+            android:id="@+id/main_scroll_view"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true"
+            android:clipToPadding="false"
+            android:paddingBottom="80dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingVertical="4dp">
+
+                <!-- Deleted Folders Notice Container -->
+                <LinearLayout
+                    android:id="@+id/layout_deleted_folders_container"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginHorizontal="12dp"
+                    android:layout_marginBottom="12dp"
+                    android:visibility="gone">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Deleted Folders"
+                        android:textColor="@color/white"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="8dp"/>
+
+                    <LinearLayout
+                        android:id="@+id/container_deleted_folders_list"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"/>
+                </LinearLayout>
+
+                <!-- 1. Folders Section -->
+                <LinearLayout
+                    android:id="@+id/layout_home_folders_section"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginBottom="20dp">
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingHorizontal="16dp"
+                        android:layout_marginBottom="12dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Folders"
+                            android:textColor="@color/white"
+                            android:textSize="19sp"
+                            android:textStyle="bold"
+                            android:layout_alignParentStart="true"
+                            android:layout_centerVertical="true"/>
+
+                        <TextView
+                            android:id="@+id/btn_home_folders_view_all"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="View all"
+                            android:textColor="#A855F7"
+                            android:textSize="14sp"
+                            android:textStyle="bold"
+                            android:layout_alignParentEnd="true"
+                            android:layout_centerVertical="true"
+                            android:padding="6dp"
+                            android:clickable="true"
+                            android:focusable="true"/>
+                    </RelativeLayout>
+
+                    <HorizontalScrollView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:scrollbars="none"
+                        android:clipToPadding="false"
+                        android:paddingHorizontal="16dp">
+
+                        <LinearLayout
+                            android:id="@+id/container_home_folders_list"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"/>
+                    </HorizontalScrollView>
+                </LinearLayout>
+
+                <!-- 2. Recent Notes Section -->
+                <LinearLayout
+                    android:id="@+id/layout_all_notes_section"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <RelativeLayout
+                        android:id="@+id/layout_recent_header_row"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingHorizontal="16dp"
+                        android:layout_marginBottom="12dp">
+
+                        <TextView
+                            android:id="@+id/tv_others_header"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Recent Notes"
+                            android:textColor="@color/white"
+                            android:textSize="19sp"
+                            android:textStyle="bold"
+                            android:layout_alignParentStart="true"
+                            android:layout_centerVertical="true"/>
+
+                        <TextView
+                            android:id="@+id/btn_recent_view_all"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="View all"
+                            android:textColor="#A855F7"
+                            android:textSize="14sp"
+                            android:textStyle="bold"
+                            android:layout_alignParentEnd="true"
+                            android:layout_centerVertical="true"
+                            android:padding="6dp"
+                            android:clickable="true"
+                            android:focusable="true"/>
+                    </RelativeLayout>
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/recycler_view"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:nestedScrollingEnabled="false"
+                        tools:listitem="@layout/note_item" />
+                </LinearLayout>
+
+                <!-- Grouped To-Dos Sections -->
+                <LinearLayout
+                    android:id="@+id/layout_todos_container"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="gone"
+                    android:layout_marginBottom="80dp">
+
+                    <!-- Today Section Header -->
+                    <RelativeLayout
+                        android:id="@+id/header_todos_today"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="?attr/selectableItemBackground"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:paddingHorizontal="20dp"
+                        android:paddingVertical="8dp"
+                        android:layout_marginTop="4dp"
+                        android:layout_marginBottom="6dp">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Today"
+                            android:textColor="@color/white"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            android:layout_alignParentStart="true"
+                            android:layout_centerVertical="true"/>
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentEnd="true"
+                            android:layout_centerVertical="true"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+                            <TextView
+                                android:id="@+id/tv_todos_today_count"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="0"
+                                android:textColor="#A855F7"
+                                android:textSize="16sp"
+                                android:textStyle="bold"
+                                android:layout_marginEnd="6dp"/>
+                            <androidx.appcompat.widget.AppCompatImageView
+                                android:id="@+id/iv_today_dropdown"
+                                android:layout_width="24dp"
+                                android:layout_height="24dp"
+                                android:src="@drawable/ic_todo_dropdown"/>
+                        </LinearLayout>
+                    </RelativeLayout>
+
+                    <!-- Today Grouped Card Container -->
+                    <LinearLayout
+                        android:id="@+id/container_todos_today"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="16dp"
+                        android:background="@drawable/bg_todos_group_card"
+                        android:paddingVertical="6dp"
+                        android:orientation="vertical">
+                        <androidx.recyclerview.widget.RecyclerView
+                            android:id="@+id/recycler_view_todos_active"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:nestedScrollingEnabled="false"
+                            tools:listitem="@layout/todo_item" />
+                    </LinearLayout>
+
+                    <!-- Completed Section Header -->
+                    <RelativeLayout
+                        android:id="@+id/header_todos_completed"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="?attr/selectableItemBackground"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:paddingHorizontal="20dp"
+                        android:paddingVertical="8dp"
+                        android:layout_marginTop="16dp"
+                        android:layout_marginBottom="6dp">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Completed"
+                            android:textColor="@color/white"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            android:layout_alignParentStart="true"
+                            android:layout_centerVertical="true"/>
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentEnd="true"
+                            android:layout_centerVertical="true"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+                            <TextView
+                                android:id="@+id/tv_todos_completed_count"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="0"
+                                android:textColor="#A855F7"
+                                android:textSize="16sp"
+                                android:textStyle="bold"
+                                android:layout_marginEnd="6dp"/>
+                            <androidx.appcompat.widget.AppCompatImageView
+                                android:id="@+id/iv_completed_dropdown"
+                                android:layout_width="24dp"
+                                android:layout_height="24dp"
+                                android:src="@drawable/ic_todo_dropdown"/>
+                        </LinearLayout>
+                    </RelativeLayout>
+
+                    <!-- Completed Grouped Card Container -->
+                    <LinearLayout
+                        android:id="@+id/container_todos_completed"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="16dp"
+                        android:background="@drawable/bg_todos_group_card"
+                        android:paddingVertical="6dp"
+                        android:orientation="vertical">
+                        <androidx.recyclerview.widget.RecyclerView
+                            android:id="@+id/recycler_view_todos_completed"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:nestedScrollingEnabled="false"
+                            tools:listitem="@layout/todo_item" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- Empty State without image, safely below folder cards -->
+                <LinearLayout
+                    android:id="@+id/layout_empty_state"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:visibility="gone"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginBottom="90dp">
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:layout_width="280dp"
+                        android:layout_height="250dp"
+                        android:src="@drawable/empty_trash_illustration"
+                        android:scaleType="centerCrop"/>
+
+                    <TextView
+                        android:id="@+id/tv_empty_title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="No notes yet"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/white" />
+                        
+                    <TextView
+                        android:id="@+id/tv_empty_desc"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:text="Tap + to create your first note"
+                        android:textSize="14sp"
+                        android:textColor="@color/text_hint" />
+                </LinearLayout>
+
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!-- Floating Action Button -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/button_add_note"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_marginEnd="20dp"
+        android:layout_marginBottom="80dp"
+        android:src="@android:drawable/ic_input_add"
+        app:backgroundTint="#A855F7"
+        app:shapeAppearanceOverlay="@style/FabRoundedSquare"
+        app:tint="#FFFFFF"
+        app:elevation="14dp"
+        app:pressedTranslationZ="24dp"
+        android:translationZ="8dp"/>
+
+    <!-- Note Long-Press Quick Actions Bottom Bar -->
+    <LinearLayout
+        android:id="@+id/layout_note_quick_actions"
+        android:layout_width="match_parent"
+        android:layout_height="72dp"
+        android:layout_gravity="bottom"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:background="@color/dark_surface"
+        android:visibility="gone"
+        android:elevation="10dp">
+
+        <!-- Pin -->
+        <LinearLayout
+            android:id="@+id/btn_note_action_pin"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?attr/selectableItemBackground">
+            <androidx.appcompat.widget.AppCompatImageView
+                android:layout_width="26dp"
+                android:layout_height="26dp"
+                android:src="@drawable/ic_card_pin"
+                app:tint="#FFC107"/>
+            <TextView
+                android:id="@+id/tv_note_action_pin_label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pin"
+                android:textColor="#FFC107"
+                android:textSize="11sp"
+                android:layout_marginTop="3dp"/>
+        </LinearLayout>
+
+        <!-- Divider -->
+        <View
+            android:layout_width="1dp"
+            android:layout_height="32dp"
+            android:background="#3A3A3C"/>
+
+        <!-- Lock / Unlock -->
+        <LinearLayout
+            android:id="@+id/btn_note_action_lock"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?attr/selectableItemBackground">
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/iv_note_action_lock"
+                android:layout_width="26dp"
+                android:layout_height="26dp"
+                android:src="@drawable/ic_lock_outline"
+                app:tint="#38BDF8"/>
+            <TextView
+                android:id="@+id/tv_note_action_lock_label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Lock"
+                android:textColor="#38BDF8"
+                android:textSize="11sp"
+                android:layout_marginTop="3dp"/>
+        </LinearLayout>
+
+        <!-- Divider -->
+        <View
+            android:layout_width="1dp"
+            android:layout_height="32dp"
+            android:background="#3A3A3C"/>
+
+        <!-- Move to Folder -->
+        <LinearLayout
+            android:id="@+id/btn_note_action_move_folder"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?attr/selectableItemBackground">
+            <androidx.appcompat.widget.AppCompatImageView
+                android:layout_width="26dp"
+                android:layout_height="26dp"
+                android:src="@drawable/ic_folder_menu"
+                app:tint="#A855F7"/>
+            <TextView
+                android:id="@+id/tv_note_action_move_label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Move Folder"
+                android:textColor="#A855F7"
+                android:textSize="11sp"
+                android:layout_marginTop="3dp"/>
+        </LinearLayout>
+
+        <!-- Divider -->
+        <View
+            android:layout_width="1dp"
+            android:layout_height="32dp"
+            android:background="#3A3A3C"/>
+
+        <!-- Delete -->
+        <LinearLayout
+            android:id="@+id/btn_note_action_delete"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?attr/selectableItemBackground">
+            <androidx.appcompat.widget.AppCompatImageView
+                android:layout_width="26dp"
+                android:layout_height="26dp"
+                android:src="@drawable/ic_delete"
+                app:tint="#FF5C5C"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Delete"
+                android:textColor="#FF5C5C"
+                android:textSize="11sp"
+                android:layout_marginTop="3dp"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Todo Selection Bottom Action Bar -->
+    <LinearLayout
+        android:id="@+id/layout_todo_bottom_bar"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:layout_gravity="bottom"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:background="@color/dark_surface"
+        android:visibility="gone"
+        android:elevation="8dp">
+        <LinearLayout
+            android:id="@+id/btn_todo_delete_selected"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:paddingHorizontal="24dp"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?attr/selectableItemBackground">
+            <androidx.appcompat.widget.AppCompatImageView
+                android:layout_width="26dp"
+                android:layout_height="26dp"
+                android:src="@drawable/ic_delete"
+                app:tint="#FF5C5C"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Delete"
+                android:textColor="#FF5C5C"
+                android:textSize="11sp"
+                android:layout_marginTop="3dp"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Floating 3D Bottom Navigation Bar -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottom_navigation"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:layout_gravity="bottom"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/bg_3d_floating_bottom_nav"
+        app:itemActiveIndicatorStyle="@null"
+        app:menu="@menu/menu_bottom_nav"
+        app:itemIconTint="@color/nav_item_color_state"
+        app:itemTextColor="@color/nav_item_color_state"
+        app:elevation="16dp"
+        android:translationZ="10dp"/>
+
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+
+    <FrameLayout
+        android:id="@+id/nav_drawer_container"
+        android:layout_width="310dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        android:background="@color/dark_bg">
+        <include layout="@layout/layout_side_drawer"/>
+    </FrameLayout>
+
+</androidx.drawerlayout.widget.DrawerLayout>
+
+
+

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Bottom 3D Bevel Edge -->
+    <item android:top="2.5dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#3B1262" />
+            <corners android:radius="12dp" />
+        </shape>
+    </item>
+    <!-- Top Main 3D Surface -->
+    <item android:bottom="2.5dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#3B2656"
+                android:endColor="#27183B"
+                android:angle="270"/>
+            <stroke android:width="1.2dp" android:color="#A855F7"/>
+            <corners android:radius="12dp" />
+        </shape>
+    </item>
+</layer-list>

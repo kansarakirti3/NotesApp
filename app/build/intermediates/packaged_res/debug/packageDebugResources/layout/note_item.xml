@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="4dp">
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/card_view_note"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="4dp"
+        app:cardElevation="0dp"
+        app:cardMaxElevation="14dp"
+        android:translationZ="3dp"
+        app:cardCornerRadius="18dp"
+        app:strokeWidth="0dp"
+        app:cardBackgroundColor="@android:color/transparent">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="14dp"
+            android:paddingTop="12dp"
+            android:paddingBottom="18dp"
+            android:background="@drawable/bg_3d_bevel_card">
+
+            <!-- Top Left Colored Dot (Hidden by default) -->
+            <View
+                android:id="@+id/view_note_dot"
+                android:layout_width="8dp"
+                android:layout_height="8dp"
+                android:layout_alignParentStart="true"
+                android:layout_alignParentTop="true"
+                android:layout_marginTop="4dp"
+                android:background="@drawable/bg_dot_circle"
+                android:visibility="gone"/>
+
+            <!-- Top Right Icon (Lock 🔒 / Pin 📌 / Star ⭐) -->
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/icon_pin"
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:layout_alignParentEnd="true"
+                android:layout_alignParentTop="true"
+                android:visibility="gone" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/icon_share"
+                android:layout_width="18dp"
+                android:layout_height="18dp"
+                android:layout_alignParentEnd="true"
+                android:layout_alignParentTop="true"
+                android:src="@drawable/ic_share"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:clickable="true"
+                android:focusable="true"
+                android:visibility="gone"/>
+
+            <!-- Note Title -->
+            <TextView
+                android:id="@+id/text_view_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_alignParentTop="true"
+                android:layout_toStartOf="@+id/icon_pin"
+                android:text="Note Title"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/white"
+                android:maxLines="1"
+                android:ellipsize="end"/>
+
+            <!-- Subtle Category Tag -->
+            <TextView
+                android:id="@+id/text_view_category"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/text_view_title"
+                android:background="@drawable/bg_3d_chip_bevel"
+                android:paddingHorizontal="8dp"
+                android:paddingVertical="3dp"
+                android:textColor="#E9D5FF"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:layout_marginTop="4dp"
+                android:visibility="gone"/>
+
+            <!-- Content Preview -->
+            <TextView
+                android:id="@+id/text_view_content"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/text_view_category"
+                android:layout_marginTop="6dp"
+                android:text="Note description preview..."
+                android:maxLines="2"
+                android:ellipsize="end"
+                android:lineSpacingExtra="2dp"
+                android:textColor="@color/text_hint"
+                android:textSize="13sp"/>
+
+            <!-- Drawing Sketch Image Thumbnail Preview -->
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/iv_drawing_preview"
+                android:layout_width="match_parent"
+                android:layout_height="80dp"
+                android:layout_below="@+id/text_view_content"
+                android:layout_marginTop="8dp"
+                android:scaleType="fitCenter"
+                android:background="@color/dark_bg"
+                android:visibility="gone"/>
+
+            <!-- Bottom Date / Timestamp -->
+            <TextView
+                android:id="@+id/text_view_timestamp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/iv_drawing_preview"
+                android:layout_marginTop="8dp"
+                android:text="Today, 8:45 am"
+                android:textColor="@color/text_hint"
+                android:textSize="11sp"/>
+
+        </RelativeLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+
+</LinearLayout>
+
+
+

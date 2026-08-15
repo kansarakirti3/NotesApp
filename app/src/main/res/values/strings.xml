@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">NotesApp</string>
+    <string name="search_hint">Search notes...</string>
+    <string name="add_note">Add Note</string>
+    <string name="save">Save</string>
+    <string name="title">Title</string>
+    <string name="content">Content</string>
+    <string name="category">Category</string>
+    <string name="all">All</string>
+    <string-array name="categories_array">
+        <item>All</item>
+        <item>Personal</item>
+        <item>Work</item>
+        <item>Ideas</item>
+        <item>Other</item>
+    </string-array>
+</resources>

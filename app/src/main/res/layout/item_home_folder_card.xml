@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="110dp"
+    android:layout_height="120dp"
+    android:layout_marginEnd="12dp"
+    android:layout_marginVertical="6dp"
+    app:cardBackgroundColor="@android:color/transparent"
+    app:cardElevation="0dp"
+    app:strokeWidth="0dp"
+    android:clickable="true"
+    android:focusable="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:paddingHorizontal="14dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="18dp"
+        android:background="@drawable/bg_3d_bevel_card"
+        android:gravity="bottom">
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/iv_folder_card_icon"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@drawable/ic_folder_menu"
+            app:tint="#42A5F5"
+            android:layout_marginBottom="14dp"
+            android:layout_gravity="start"/>
+
+        <TextView
+            android:id="@+id/tv_folder_card_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Work"
+            android:textColor="@color/white"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:maxLines="1"
+            android:ellipsize="end"/>
+
+        <TextView
+            android:id="@+id/tv_folder_card_count"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="12 notes"
+            android:textColor="@color/text_hint"
+            android:textSize="12sp"
+            android:layout_marginTop="2dp"
+            android:maxLines="1"/>
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>
+
+
+

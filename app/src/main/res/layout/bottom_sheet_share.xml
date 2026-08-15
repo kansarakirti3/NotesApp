@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bottom_sheet_rounded_bg"
+    android:paddingTop="16dp"
+    android:paddingBottom="8dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Share note"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:gravity="center"
+        android:paddingTop="8dp"
+        android:paddingBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/btnShareText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Share as text"
+        android:textColor="@color/fab_yellow"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:padding="16dp"
+        android:background="?attr/selectableItemBackground"/>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#333333"
+        android:layout_marginHorizontal="32dp"/>
+
+    <TextView
+        android:id="@+id/btnShareImage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Share as image"
+        android:textColor="@color/fab_yellow"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:padding="16dp"
+        android:background="?attr/selectableItemBackground"/>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#333333"
+        android:layout_marginHorizontal="32dp"/>
+
+    <TextView
+        android:id="@+id/btnShareWord"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Share as Word file"
+        android:textColor="@color/fab_yellow"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:padding="16dp"
+        android:background="?attr/selectableItemBackground"/>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#333333"
+        android:layout_marginHorizontal="32dp"/>
+
+    <TextView
+        android:id="@+id/btnCancel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cancel"
+        android:textColor="@color/fab_yellow"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:padding="16dp"
+        android:background="?attr/selectableItemBackground"/>
+
+</LinearLayout>
+
+
+

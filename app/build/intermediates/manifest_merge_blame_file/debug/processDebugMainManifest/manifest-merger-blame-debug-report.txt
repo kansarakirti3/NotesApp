@@ -1,0 +1,431 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.notesapp"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission
+11-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:5:5-108
+12        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+12-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:5:22-78
+13        android:maxSdkVersion="28" />
+13-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:5:79-105
+14    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+14-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:6:5-80
+14-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:6:22-77
+15    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+15-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:7:5-76
+15-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:7:22-73
+16    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+16-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:8:5-71
+16-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:8:22-68
+17    <uses-permission android:name="android.permission.INTERNET" />
+17-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:9:5-67
+17-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:9:22-64
+18    <uses-permission android:name="android.permission.CAMERA" />
+18-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:10:5-65
+18-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:10:22-62
+19
+20    <uses-feature
+20-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:11:5-85
+21        android:name="android.hardware.camera"
+21-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:11:19-57
+22        android:required="false" />
+22-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:11:58-82
+23    <uses-feature
+23-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:12:5-89
+24        android:name="android.hardware.microphone"
+24-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:12:19-61
+25        android:required="false" />
+25-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:12:62-86
+26
+27    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+27-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:14:5-77
+27-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:14:22-74
+28    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+28-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:15:5-79
+28-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:15:22-76
+29    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+29-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:16:5-79
+29-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:16:22-76
+30    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+30-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:17:5-81
+30-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:17:22-78
+31
+32    <queries>
+32-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:19:5-23:15
+33        <intent>
+33-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:20:9-22:18
+34            <action android:name="android.media.action.IMAGE_CAPTURE" />
+34-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:21:13-73
+34-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:21:21-70
+35        </intent>
+36    </queries>
+37    <!-- Although the *SdkVersion is captured in gradle build files, this is required for non gradle builds -->
+38    <!-- <uses-sdk android:minSdkVersion="14" /> -->
+39    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+39-->[com.google.firebase:firebase-firestore:24.10.0] C:\Users\kansa\.gradle\caches\transforms-4\6ab09407eafd4bc80f91e6165671a242\transformed\firebase-firestore-24.10.0\AndroidManifest.xml:10:5-79
+39-->[com.google.firebase:firebase-firestore:24.10.0] C:\Users\kansa\.gradle\caches\transforms-4\6ab09407eafd4bc80f91e6165671a242\transformed\firebase-firestore-24.10.0\AndroidManifest.xml:10:22-76
+40
+41    <permission
+41-->[androidx.core:core:1.9.0] C:\Users\kansa\.gradle\caches\transforms-4\802895608bcd31b4ab9443d721f409af\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+42        android:name="com.example.notesapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+42-->[androidx.core:core:1.9.0] C:\Users\kansa\.gradle\caches\transforms-4\802895608bcd31b4ab9443d721f409af\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+43        android:protectionLevel="signature" />
+43-->[androidx.core:core:1.9.0] C:\Users\kansa\.gradle\caches\transforms-4\802895608bcd31b4ab9443d721f409af\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+44
+45    <uses-permission android:name="com.example.notesapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+45-->[androidx.core:core:1.9.0] C:\Users\kansa\.gradle\caches\transforms-4\802895608bcd31b4ab9443d721f409af\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+45-->[androidx.core:core:1.9.0] C:\Users\kansa\.gradle\caches\transforms-4\802895608bcd31b4ab9443d721f409af\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+46
+47    <application
+47-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:25:5-86:19
+48        android:allowBackup="true"
+48-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:26:9-35
+49        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+49-->[androidx.core:core:1.9.0] C:\Users\kansa\.gradle\caches\transforms-4\802895608bcd31b4ab9443d721f409af\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+50        android:debuggable="true"
+51        android:extractNativeLibs="false"
+52        android:icon="@drawable/app_logo"
+52-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:27:9-42
+53        android:label="@string/app_name"
+53-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:28:9-41
+54        android:roundIcon="@drawable/app_logo"
+54-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:29:9-47
+55        android:supportsRtl="true"
+55-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:30:9-35
+56        android:testOnly="true"
+57        android:theme="@style/Theme.NotesApp" >
+57-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:31:9-46
+58        <activity
+58-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:32:9-35:53
+59            android:name="com.example.notesapp.SettingsActivity"
+59-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:33:13-45
+60            android:exported="true"
+60-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:34:13-36
+61            android:theme="@style/Theme.NotesApp" />
+61-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:35:13-50
+62        <activity
+62-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:37:9-45:20
+63            android:name="com.example.notesapp.MainActivity"
+63-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:38:13-41
+64            android:exported="true"
+64-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:39:13-36
+65            android:theme="@style/Theme.NotesApp" >
+65-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:40:13-50
+66            <intent-filter>
+66-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:41:13-44:29
+67                <action android:name="android.intent.action.MAIN" />
+67-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:42:17-69
+67-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:42:25-66
+68
+69                <category android:name="android.intent.category.LAUNCHER" />
+69-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:43:17-77
+69-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:43:27-74
+70            </intent-filter>
+71        </activity>
+72        <activity
+72-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:47:9-50:58
+73            android:name="com.example.notesapp.AddEditNoteActivity"
+73-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:48:13-48
+74            android:exported="true"
+74-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:49:13-36
+75            android:windowSoftInputMode="adjustResize" />
+75-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:50:13-55
+76        <activity android:name="com.example.notesapp.ImagePreviewActivity" />
+76-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:51:9-58
+76-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:51:19-55
+77        <activity
+77-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:52:9-92
+78            android:name="com.example.notesapp.AllNotesActivity"
+78-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:52:19-51
+79            android:theme="@style/Theme.NotesApp" />
+79-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:52:52-89
+80        <activity
+80-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:53:9-113
+81            android:name="com.example.notesapp.AboutActivity"
+81-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:53:19-48
+82            android:exported="true"
+82-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:53:87-110
+83            android:theme="@style/Theme.NotesApp" />
+83-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:53:49-86
+84        <activity
+84-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:54:9-92
+85            android:name="com.example.notesapp.LicensesActivity"
+85-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:54:19-51
+86            android:theme="@style/Theme.NotesApp" />
+86-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:54:52-89
+87        <activity
+87-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:55:9-124
+88            android:name="com.example.notesapp.RecentlyDeletedActivity"
+88-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:55:19-58
+89            android:exported="false"
+89-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:55:97-121
+90            android:theme="@style/Theme.NotesApp" />
+90-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:55:59-96
+91
+92        <provider
+92-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:57:9-65:20
+93            android:name="androidx.core.content.FileProvider"
+93-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:58:13-62
+94            android:authorities="com.example.notesapp.fileprovider"
+94-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:59:13-68
+95            android:exported="false"
+95-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:60:13-37
+96            android:grantUriPermissions="true" >
+96-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:61:13-47
+97            <meta-data
+97-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:62:13-64:54
+98                android:name="android.support.FILE_PROVIDER_PATHS"
+98-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:63:17-67
+99                android:resource="@xml/file_paths" />
+99-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:64:17-51
+100        </provider>
+101
+102        <receiver
+102-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:67:9-70:40
+103            android:name="com.example.notesapp.utils.ReminderReceiver"
+103-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:68:13-51
+104            android:enabled="true"
+104-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:69:13-35
+105            android:exported="false" />
+105-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:70:13-37
+106
+107        <service
+107-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:72:9-74:72
+108            android:name="com.example.notesapp.widget.NoteWidgetService"
+108-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:73:13-53
+109            android:permission="android.permission.BIND_REMOTEVIEWS" />
+109-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:74:13-69
+110
+111        <receiver
+111-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:76:9-85:20
+112            android:name="com.example.notesapp.widget.NoteWidgetProvider"
+112-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:77:13-54
+113            android:exported="true" >
+113-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:78:13-36
+114            <intent-filter>
+114-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:79:13-81:29
+115                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+115-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:80:17-84
+115-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:80:25-81
+116            </intent-filter>
+117
+118            <meta-data
+118-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:82:13-84:60
+119                android:name="android.appwidget.provider"
+119-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:83:17-58
+120                android:resource="@xml/widget_note_info" />
+120-->C:\Users\kansa\.gemini\antigravity-ide\scratch\NotesApp\app\src\main\AndroidManifest.xml:84:17-57
+121        </receiver>
+122
+123        <service
+123-->[androidx.room:room-runtime:2.6.1] C:\Users\kansa\.gradle\caches\transforms-4\33d8471c07cced81734453600c0193da\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+124            android:name="androidx.room.MultiInstanceInvalidationService"
+124-->[androidx.room:room-runtime:2.6.1] C:\Users\kansa\.gradle\caches\transforms-4\33d8471c07cced81734453600c0193da\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+125            android:directBootAware="true"
+125-->[androidx.room:room-runtime:2.6.1] C:\Users\kansa\.gradle\caches\transforms-4\33d8471c07cced81734453600c0193da\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+126            android:exported="false" />
+126-->[androidx.room:room-runtime:2.6.1] C:\Users\kansa\.gradle\caches\transforms-4\33d8471c07cced81734453600c0193da\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+127        <service
+127-->[com.google.firebase:firebase-firestore:24.10.0] C:\Users\kansa\.gradle\caches\transforms-4\6ab09407eafd4bc80f91e6165671a242\transformed\firebase-firestore-24.10.0\AndroidManifest.xml:14:9-23:19
+128            android:name="com.google.firebase.components.ComponentDiscoveryService"
+128-->[com.google.firebase:firebase-firestore:24.10.0] C:\Users\kansa\.gradle\caches\transforms-4\6ab09407eafd4bc80f91e6165671a242\transformed\firebase-firestore-24.10.0\AndroidManifest.xml:15:13-84
+129            android:directBootAware="true"
+129-->[com.google.firebase:firebase-common:20.4.2] C:\Users\kansa\.gradle\caches\transforms-4\bb7833eee7415f654f55f9e3c538525a\transformed\firebase-common-20.4.2\AndroidManifest.xml:32:13-43
+130            android:exported="false" >
+130-->[com.google.firebase:firebase-firestore:24.10.0] C:\Users\kansa\.gradle\caches\transforms-4\6ab09407eafd4bc80f91e6165671a242\transformed\firebase-firestore-24.10.0\AndroidManifest.xml:16:13-37
+131            <meta-data
+131-->[com.google.firebase:firebase-firestore:24.10.0] C:\Users\kansa\.gradle\caches\transforms-4\6ab09407eafd4bc80f91e6165671a242\transformed\firebase-firestore-24.10.0\AndroidManifest.xml:17:13-19:85
+132                android:name="com.google.firebase.components:com.google.firebase.firestore.FirebaseFirestoreKtxRegistrar"
+132-->[com.google.firebase:firebase-firestore:24.10.0] C:\Users\kansa\.gradle\caches\transforms-4\6ab09407eafd4bc80f91e6165671a242\transformed\firebase-firestore-24.10.0\AndroidManifest.xml:18:17-122
+133                android:value="com.google.firebase.components.ComponentRegistrar" />
+133-->[com.google.firebase:firebase-firestore:24.10.0] C:\Users\kansa\.gradle\caches\transforms-4\6ab09407eafd4bc80f91e6165671a242\transformed\firebase-firestore-24.10.0\AndroidManifest.xml:19:17-82
+134            <meta-data
+134-->[com.google.firebase:firebase-firestore:24.10.0] C:\Users\kansa\.gradle\caches\transforms-4\6ab09407eafd4bc80f91e6165671a242\transformed\firebase-firestore-24.10.0\AndroidManifest.xml:20:13-22:85
+135                android:name="com.google.firebase.components:com.google.firebase.firestore.FirestoreRegistrar"
+135-->[com.google.firebase:firebase-firestore:24.10.0] C:\Users\kansa\.gradle\caches\transforms-4\6ab09407eafd4bc80f91e6165671a242\transformed\firebase-firestore-24.10.0\AndroidManifest.xml:21:17-111
+136                android:value="com.google.firebase.components.ComponentRegistrar" />
+136-->[com.google.firebase:firebase-firestore:24.10.0] C:\Users\kansa\.gradle\caches\transforms-4\6ab09407eafd4bc80f91e6165671a242\transformed\firebase-firestore-24.10.0\AndroidManifest.xml:22:17-82
+137            <meta-data
+137-->[com.google.firebase:firebase-common-ktx:20.4.2] C:\Users\kansa\.gradle\caches\transforms-4\2bfb0e277bd46aa4a641cc73e6cd37e2\transformed\firebase-common-ktx-20.4.2\AndroidManifest.xml:12:13-14:85
+138                android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar"
+138-->[com.google.firebase:firebase-common-ktx:20.4.2] C:\Users\kansa\.gradle\caches\transforms-4\2bfb0e277bd46aa4a641cc73e6cd37e2\transformed\firebase-common-ktx-20.4.2\AndroidManifest.xml:13:17-116
+139                android:value="com.google.firebase.components.ComponentRegistrar" />
+139-->[com.google.firebase:firebase-common-ktx:20.4.2] C:\Users\kansa\.gradle\caches\transforms-4\2bfb0e277bd46aa4a641cc73e6cd37e2\transformed\firebase-common-ktx-20.4.2\AndroidManifest.xml:14:17-82
+140            <meta-data
+140-->[com.google.firebase:firebase-common:20.4.2] C:\Users\kansa\.gradle\caches\transforms-4\bb7833eee7415f654f55f9e3c538525a\transformed\firebase-common-20.4.2\AndroidManifest.xml:35:13-37:85
+141                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+141-->[com.google.firebase:firebase-common:20.4.2] C:\Users\kansa\.gradle\caches\transforms-4\bb7833eee7415f654f55f9e3c538525a\transformed\firebase-common-20.4.2\AndroidManifest.xml:36:17-109
+142                android:value="com.google.firebase.components.ComponentRegistrar" />
+142-->[com.google.firebase:firebase-common:20.4.2] C:\Users\kansa\.gradle\caches\transforms-4\bb7833eee7415f654f55f9e3c538525a\transformed\firebase-common-20.4.2\AndroidManifest.xml:37:17-82
+143        </service>
+144        <service
+144-->[com.google.android.gms:play-services-mlkit-text-recognition-common:19.0.0] C:\Users\kansa\.gradle\caches\transforms-4\c2a322f546a066b017b1cd1e7a25244a\transformed\play-services-mlkit-text-recognition-common-19.0.0\AndroidManifest.xml:9:9-15:19
+145            android:name="com.google.mlkit.common.internal.MlKitComponentDiscoveryService"
+145-->[com.google.android.gms:play-services-mlkit-text-recognition-common:19.0.0] C:\Users\kansa\.gradle\caches\transforms-4\c2a322f546a066b017b1cd1e7a25244a\transformed\play-services-mlkit-text-recognition-common-19.0.0\AndroidManifest.xml:10:13-91
+146            android:directBootAware="true"
+146-->[com.google.mlkit:common:18.8.0] C:\Users\kansa\.gradle\caches\transforms-4\537184af933881b8aa1e03d323b27120\transformed\common-18.8.0\AndroidManifest.xml:17:13-43
+147            android:exported="false" >
+147-->[com.google.android.gms:play-services-mlkit-text-recognition-common:19.0.0] C:\Users\kansa\.gradle\caches\transforms-4\c2a322f546a066b017b1cd1e7a25244a\transformed\play-services-mlkit-text-recognition-common-19.0.0\AndroidManifest.xml:11:13-37
+148            <meta-data
+148-->[com.google.android.gms:play-services-mlkit-text-recognition-common:19.0.0] C:\Users\kansa\.gradle\caches\transforms-4\c2a322f546a066b017b1cd1e7a25244a\transformed\play-services-mlkit-text-recognition-common-19.0.0\AndroidManifest.xml:12:13-14:85
+149                android:name="com.google.firebase.components:com.google.mlkit.vision.text.internal.TextRegistrar"
+149-->[com.google.android.gms:play-services-mlkit-text-recognition-common:19.0.0] C:\Users\kansa\.gradle\caches\transforms-4\c2a322f546a066b017b1cd1e7a25244a\transformed\play-services-mlkit-text-recognition-common-19.0.0\AndroidManifest.xml:13:17-114
+150                android:value="com.google.firebase.components.ComponentRegistrar" />
+150-->[com.google.android.gms:play-services-mlkit-text-recognition-common:19.0.0] C:\Users\kansa\.gradle\caches\transforms-4\c2a322f546a066b017b1cd1e7a25244a\transformed\play-services-mlkit-text-recognition-common-19.0.0\AndroidManifest.xml:14:17-82
+151            <meta-data
+151-->[com.google.mlkit:vision-common:17.3.0] C:\Users\kansa\.gradle\caches\transforms-4\8b036cb212b259990b1e3639b4244ba1\transformed\vision-common-17.3.0\AndroidManifest.xml:12:13-14:85
+152                android:name="com.google.firebase.components:com.google.mlkit.vision.common.internal.VisionCommonRegistrar"
+152-->[com.google.mlkit:vision-common:17.3.0] C:\Users\kansa\.gradle\caches\transforms-4\8b036cb212b259990b1e3639b4244ba1\transformed\vision-common-17.3.0\AndroidManifest.xml:13:17-124
+153                android:value="com.google.firebase.components.ComponentRegistrar" />
+153-->[com.google.mlkit:vision-common:17.3.0] C:\Users\kansa\.gradle\caches\transforms-4\8b036cb212b259990b1e3639b4244ba1\transformed\vision-common-17.3.0\AndroidManifest.xml:14:17-82
+154            <meta-data
+154-->[com.google.mlkit:common:18.8.0] C:\Users\kansa\.gradle\caches\transforms-4\537184af933881b8aa1e03d323b27120\transformed\common-18.8.0\AndroidManifest.xml:20:13-22:85
+155                android:name="com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar"
+155-->[com.google.mlkit:common:18.8.0] C:\Users\kansa\.gradle\caches\transforms-4\537184af933881b8aa1e03d323b27120\transformed\common-18.8.0\AndroidManifest.xml:21:17-120
+156                android:value="com.google.firebase.components.ComponentRegistrar" />
+156-->[com.google.mlkit:common:18.8.0] C:\Users\kansa\.gradle\caches\transforms-4\537184af933881b8aa1e03d323b27120\transformed\common-18.8.0\AndroidManifest.xml:22:17-82
+157        </service>
+158
+159        <provider
+159-->[com.google.mlkit:common:18.8.0] C:\Users\kansa\.gradle\caches\transforms-4\537184af933881b8aa1e03d323b27120\transformed\common-18.8.0\AndroidManifest.xml:9:9-13:38
+160            android:name="com.google.mlkit.common.internal.MlKitInitProvider"
+160-->[com.google.mlkit:common:18.8.0] C:\Users\kansa\.gradle\caches\transforms-4\537184af933881b8aa1e03d323b27120\transformed\common-18.8.0\AndroidManifest.xml:10:13-78
+161            android:authorities="com.example.notesapp.mlkitinitprovider"
+161-->[com.google.mlkit:common:18.8.0] C:\Users\kansa\.gradle\caches\transforms-4\537184af933881b8aa1e03d323b27120\transformed\common-18.8.0\AndroidManifest.xml:11:13-69
+162            android:exported="false"
+162-->[com.google.mlkit:common:18.8.0] C:\Users\kansa\.gradle\caches\transforms-4\537184af933881b8aa1e03d323b27120\transformed\common-18.8.0\AndroidManifest.xml:12:13-37
+163            android:initOrder="99" />
+163-->[com.google.mlkit:common:18.8.0] C:\Users\kansa\.gradle\caches\transforms-4\537184af933881b8aa1e03d323b27120\transformed\common-18.8.0\AndroidManifest.xml:13:13-35
+164
+165        <activity
+165-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\kansa\.gradle\caches\transforms-4\82e64fcc1f9da8d2fc8435d92471593a\transformed\play-services-base-18.1.0\AndroidManifest.xml:20:9-22:45
+166            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+166-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\kansa\.gradle\caches\transforms-4\82e64fcc1f9da8d2fc8435d92471593a\transformed\play-services-base-18.1.0\AndroidManifest.xml:20:19-85
+167            android:exported="false"
+167-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\kansa\.gradle\caches\transforms-4\82e64fcc1f9da8d2fc8435d92471593a\transformed\play-services-base-18.1.0\AndroidManifest.xml:22:19-43
+168            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+168-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\kansa\.gradle\caches\transforms-4\82e64fcc1f9da8d2fc8435d92471593a\transformed\play-services-base-18.1.0\AndroidManifest.xml:21:19-78
+169
+170        <provider
+170-->[com.google.firebase:firebase-common:20.4.2] C:\Users\kansa\.gradle\caches\transforms-4\bb7833eee7415f654f55f9e3c538525a\transformed\firebase-common-20.4.2\AndroidManifest.xml:23:9-28:39
+171            android:name="com.google.firebase.provider.FirebaseInitProvider"
+171-->[com.google.firebase:firebase-common:20.4.2] C:\Users\kansa\.gradle\caches\transforms-4\bb7833eee7415f654f55f9e3c538525a\transformed\firebase-common-20.4.2\AndroidManifest.xml:24:13-77
+172            android:authorities="com.example.notesapp.firebaseinitprovider"
+172-->[com.google.firebase:firebase-common:20.4.2] C:\Users\kansa\.gradle\caches\transforms-4\bb7833eee7415f654f55f9e3c538525a\transformed\firebase-common-20.4.2\AndroidManifest.xml:25:13-72
+173            android:directBootAware="true"
+173-->[com.google.firebase:firebase-common:20.4.2] C:\Users\kansa\.gradle\caches\transforms-4\bb7833eee7415f654f55f9e3c538525a\transformed\firebase-common-20.4.2\AndroidManifest.xml:26:13-43
+174            android:exported="false"
+174-->[com.google.firebase:firebase-common:20.4.2] C:\Users\kansa\.gradle\caches\transforms-4\bb7833eee7415f654f55f9e3c538525a\transformed\firebase-common-20.4.2\AndroidManifest.xml:27:13-37
+175            android:initOrder="100" />
+175-->[com.google.firebase:firebase-common:20.4.2] C:\Users\kansa\.gradle\caches\transforms-4\bb7833eee7415f654f55f9e3c538525a\transformed\firebase-common-20.4.2\AndroidManifest.xml:28:13-36
+176        <provider
+176-->[androidx.emoji2:emoji2:1.2.0] C:\Users\kansa\.gradle\caches\transforms-4\b0ab3d999757b1d0f86221e2574216c5\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+177            android:name="androidx.startup.InitializationProvider"
+177-->[androidx.emoji2:emoji2:1.2.0] C:\Users\kansa\.gradle\caches\transforms-4\b0ab3d999757b1d0f86221e2574216c5\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+178            android:authorities="com.example.notesapp.androidx-startup"
+178-->[androidx.emoji2:emoji2:1.2.0] C:\Users\kansa\.gradle\caches\transforms-4\b0ab3d999757b1d0f86221e2574216c5\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+179            android:exported="false" >
+179-->[androidx.emoji2:emoji2:1.2.0] C:\Users\kansa\.gradle\caches\transforms-4\b0ab3d999757b1d0f86221e2574216c5\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+180            <meta-data
+180-->[androidx.emoji2:emoji2:1.2.0] C:\Users\kansa\.gradle\caches\transforms-4\b0ab3d999757b1d0f86221e2574216c5\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+181                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+181-->[androidx.emoji2:emoji2:1.2.0] C:\Users\kansa\.gradle\caches\transforms-4\b0ab3d999757b1d0f86221e2574216c5\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+182                android:value="androidx.startup" />
+182-->[androidx.emoji2:emoji2:1.2.0] C:\Users\kansa\.gradle\caches\transforms-4\b0ab3d999757b1d0f86221e2574216c5\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+183            <meta-data
+183-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\kansa\.gradle\caches\transforms-4\a1c5e89d0ffc4ec356353c120aac367b\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+184                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+184-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\kansa\.gradle\caches\transforms-4\a1c5e89d0ffc4ec356353c120aac367b\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+185                android:value="androidx.startup" />
+185-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\kansa\.gradle\caches\transforms-4\a1c5e89d0ffc4ec356353c120aac367b\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+186            <meta-data
+186-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\kansa\.gradle\caches\transforms-4\c0e4a51d2e21881309628d7bf4bc5f00\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+187                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+187-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\kansa\.gradle\caches\transforms-4\c0e4a51d2e21881309628d7bf4bc5f00\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+188                android:value="androidx.startup" />
+188-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\kansa\.gradle\caches\transforms-4\c0e4a51d2e21881309628d7bf4bc5f00\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+189        </provider>
+190
+191        <meta-data
+191-->[com.google.android.gms:play-services-basement:18.1.0] C:\Users\kansa\.gradle\caches\transforms-4\0c745b204f198d3f2548d66343e84590\transformed\play-services-basement-18.1.0\AndroidManifest.xml:21:9-23:69
+192            android:name="com.google.android.gms.version"
+192-->[com.google.android.gms:play-services-basement:18.1.0] C:\Users\kansa\.gradle\caches\transforms-4\0c745b204f198d3f2548d66343e84590\transformed\play-services-basement-18.1.0\AndroidManifest.xml:22:13-58
+193            android:value="@integer/google_play_services_version" />
+193-->[com.google.android.gms:play-services-basement:18.1.0] C:\Users\kansa\.gradle\caches\transforms-4\0c745b204f198d3f2548d66343e84590\transformed\play-services-basement-18.1.0\AndroidManifest.xml:23:13-66
+194
+195        <receiver
+195-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\kansa\.gradle\caches\transforms-4\c0e4a51d2e21881309628d7bf4bc5f00\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+196            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+196-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\kansa\.gradle\caches\transforms-4\c0e4a51d2e21881309628d7bf4bc5f00\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+197            android:directBootAware="false"
+197-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\kansa\.gradle\caches\transforms-4\c0e4a51d2e21881309628d7bf4bc5f00\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+198            android:enabled="true"
+198-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\kansa\.gradle\caches\transforms-4\c0e4a51d2e21881309628d7bf4bc5f00\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+199            android:exported="true"
+199-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\kansa\.gradle\caches\transforms-4\c0e4a51d2e21881309628d7bf4bc5f00\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+200            android:permission="android.permission.DUMP" >
+200-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\kansa\.gradle\caches\transforms-4\c0e4a51d2e21881309628d7bf4bc5f00\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+201            <intent-filter>
+201-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\kansa\.gradle\caches\transforms-4\c0e4a51d2e21881309628d7bf4bc5f00\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+202                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+202-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\kansa\.gradle\caches\transforms-4\c0e4a51d2e21881309628d7bf4bc5f00\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+202-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\kansa\.gradle\caches\transforms-4\c0e4a51d2e21881309628d7bf4bc5f00\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+203            </intent-filter>
+204            <intent-filter>
+204-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\kansa\.gradle\caches\transforms-4\c0e4a51d2e21881309628d7bf4bc5f00\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+205                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+205-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\kansa\.gradle\caches\transforms-4\c0e4a51d2e21881309628d7bf4bc5f00\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+205-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\kansa\.gradle\caches\transforms-4\c0e4a51d2e21881309628d7bf4bc5f00\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+206            </intent-filter>
+207            <intent-filter>
+207-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\kansa\.gradle\caches\transforms-4\c0e4a51d2e21881309628d7bf4bc5f00\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+208                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+208-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\kansa\.gradle\caches\transforms-4\c0e4a51d2e21881309628d7bf4bc5f00\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+208-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\kansa\.gradle\caches\transforms-4\c0e4a51d2e21881309628d7bf4bc5f00\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+209            </intent-filter>
+210            <intent-filter>
+210-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\kansa\.gradle\caches\transforms-4\c0e4a51d2e21881309628d7bf4bc5f00\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+211                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+211-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\kansa\.gradle\caches\transforms-4\c0e4a51d2e21881309628d7bf4bc5f00\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+211-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\kansa\.gradle\caches\transforms-4\c0e4a51d2e21881309628d7bf4bc5f00\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+212            </intent-filter>
+213        </receiver>
+214
+215        <service
+215-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\kansa\.gradle\caches\transforms-4\e840e617dd5b2e82745dbecd74cb814d\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:29:9-35:19
+216            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+216-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\kansa\.gradle\caches\transforms-4\e840e617dd5b2e82745dbecd74cb814d\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:30:13-103
+217            android:exported="false" >
+217-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\kansa\.gradle\caches\transforms-4\e840e617dd5b2e82745dbecd74cb814d\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:31:13-37
+218            <meta-data
+218-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\kansa\.gradle\caches\transforms-4\e840e617dd5b2e82745dbecd74cb814d\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:32:13-34:39
+219                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+219-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\kansa\.gradle\caches\transforms-4\e840e617dd5b2e82745dbecd74cb814d\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:33:17-94
+220                android:value="cct" />
+220-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\kansa\.gradle\caches\transforms-4\e840e617dd5b2e82745dbecd74cb814d\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:34:17-36
+221        </service>
+222        <service
+222-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\kansa\.gradle\caches\transforms-4\72baa88748e622864bcd596f4874703e\transformed\transport-runtime-2.2.6\AndroidManifest.xml:26:9-30:19
+223            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+223-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\kansa\.gradle\caches\transforms-4\72baa88748e622864bcd596f4874703e\transformed\transport-runtime-2.2.6\AndroidManifest.xml:27:13-117
+224            android:exported="false"
+224-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\kansa\.gradle\caches\transforms-4\72baa88748e622864bcd596f4874703e\transformed\transport-runtime-2.2.6\AndroidManifest.xml:28:13-37
+225            android:permission="android.permission.BIND_JOB_SERVICE" >
+225-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\kansa\.gradle\caches\transforms-4\72baa88748e622864bcd596f4874703e\transformed\transport-runtime-2.2.6\AndroidManifest.xml:29:13-69
+226        </service>
+227
+228        <receiver
+228-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\kansa\.gradle\caches\transforms-4\72baa88748e622864bcd596f4874703e\transformed\transport-runtime-2.2.6\AndroidManifest.xml:32:9-34:40
+229            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+229-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\kansa\.gradle\caches\transforms-4\72baa88748e622864bcd596f4874703e\transformed\transport-runtime-2.2.6\AndroidManifest.xml:33:13-132
+230            android:exported="false" />
+230-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\kansa\.gradle\caches\transforms-4\72baa88748e622864bcd596f4874703e\transformed\transport-runtime-2.2.6\AndroidManifest.xml:34:13-37
+231    </application>
+232
+233</manifest>

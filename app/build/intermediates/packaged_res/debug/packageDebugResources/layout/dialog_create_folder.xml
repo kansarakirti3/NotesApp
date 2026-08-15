@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_dialog_rounded"
+    android:padding="24dp"
+    android:layout_margin="20dp">
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="New Folder"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <!-- Folder Name Label -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Folder Name"
+        android:textColor="@color/text_hint"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:layout_marginTop="20dp" />
+
+    <!-- Folder Name Input -->
+    <EditText
+        android:id="@+id/et_folder_name"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@drawable/bg_input_folder_name"
+        android:hint="Enter folder name..."
+        android:textColorHint="#7F7F87"
+        android:textColor="@color/white"
+        android:textSize="15sp"
+        android:paddingHorizontal="16dp"
+        android:layout_marginTop="8dp"
+        android:singleLine="true"
+        android:maxLines="1"
+        android:inputType="textCapWords" />
+
+    <!-- Folder Color Label -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Folder Color"
+        android:textColor="@color/text_hint"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:layout_marginTop="22dp" />
+
+    <!-- Color Dots Row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="14dp"
+        android:weightSum="7">
+
+        <!-- Dot 1: Pink -->
+        <FrameLayout
+            android:id="@+id/container_color_pink"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:focusable="true">
+
+            <View
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:layout_gravity="center"
+                android:background="@drawable/ic_circle_fill"
+                android:backgroundTint="#FF7043"/>
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/iv_check_pink"
+                android:layout_width="18dp"
+                android:layout_height="18dp"
+                android:layout_gravity="center"
+                android:src="@drawable/ic_check"
+                app:tint="@color/white"
+                android:visibility="gone"/>
+        </FrameLayout>
+
+        <!-- Dot 2: Orange -->
+        <FrameLayout
+            android:id="@+id/container_color_orange"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:focusable="true">
+
+            <View
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:layout_gravity="center"
+                android:background="@drawable/ic_circle_fill"
+                android:backgroundTint="#FF9800"/>
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/iv_check_orange"
+                android:layout_width="18dp"
+                android:layout_height="18dp"
+                android:layout_gravity="center"
+                android:src="@drawable/ic_check"
+                app:tint="@color/white"
+                android:visibility="gone"/>
+        </FrameLayout>
+
+        <!-- Dot 3: Yellow -->
+        <FrameLayout
+            android:id="@+id/container_color_yellow"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:focusable="true">
+
+            <View
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:layout_gravity="center"
+                android:background="@drawable/ic_circle_fill"
+                android:backgroundTint="#FFD54F"/>
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/iv_check_yellow"
+                android:layout_width="18dp"
+                android:layout_height="18dp"
+                android:layout_gravity="center"
+                android:src="@drawable/ic_check"
+                app:tint="@color/white"
+                android:visibility="gone"/>
+        </FrameLayout>
+
+        <!-- Dot 4: Green (Default Selected) -->
+        <FrameLayout
+            android:id="@+id/container_color_green"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:focusable="true">
+
+            <View
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:layout_gravity="center"
+                android:background="@drawable/ic_circle_fill"
+                android:backgroundTint="#4CAF50"/>
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/iv_check_green"
+                android:layout_width="18dp"
+                android:layout_height="18dp"
+                android:layout_gravity="center"
+                android:src="@drawable/ic_check"
+                app:tint="@color/white"
+                android:visibility="visible"/>
+        </FrameLayout>
+
+        <!-- Dot 5: Blue -->
+        <FrameLayout
+            android:id="@+id/container_color_blue"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:focusable="true">
+
+            <View
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:layout_gravity="center"
+                android:background="@drawable/ic_circle_fill"
+                android:backgroundTint="#42A5F5"/>
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/iv_check_blue"
+                android:layout_width="18dp"
+                android:layout_height="18dp"
+                android:layout_gravity="center"
+                android:src="@drawable/ic_check"
+                app:tint="@color/white"
+                android:visibility="gone"/>
+        </FrameLayout>
+
+        <!-- Dot 6: Purple -->
+        <FrameLayout
+            android:id="@+id/container_color_purple"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:focusable="true">
+
+            <View
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:layout_gravity="center"
+                android:background="@drawable/ic_circle_fill"
+                android:backgroundTint="#AB47BC"/>
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/iv_check_purple"
+                android:layout_width="18dp"
+                android:layout_height="18dp"
+                android:layout_gravity="center"
+                android:src="@drawable/ic_check"
+                app:tint="@color/white"
+                android:visibility="gone"/>
+        </FrameLayout>
+
+        <!-- Dot 7: Grey -->
+        <FrameLayout
+            android:id="@+id/container_color_grey"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:focusable="true">
+
+            <View
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:layout_gravity="center"
+                android:background="@drawable/ic_circle_fill"
+                android:backgroundTint="#9E9E9E"/>
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/iv_check_grey"
+                android:layout_width="18dp"
+                android:layout_height="18dp"
+                android:layout_gravity="center"
+                android:src="@drawable/ic_check"
+                app:tint="@color/white"
+                android:visibility="gone"/>
+        </FrameLayout>
+    </LinearLayout>
+
+    <!-- Bottom Action Buttons: Cancel and Create -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end"
+        android:orientation="horizontal"
+        android:layout_marginTop="28dp">
+
+        <TextView
+            android:id="@+id/btn_dialog_cancel"
+            android:layout_width="90dp"
+            android:layout_height="42dp"
+            android:background="@drawable/bg_btn_cancel"
+            android:gravity="center"
+            android:text="Cancel"
+            android:textColor="@color/white"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:clickable="true"
+            android:focusable="true"
+            android:layout_marginEnd="12dp"/>
+
+        <TextView
+            android:id="@+id/btn_dialog_create"
+            android:layout_width="95dp"
+            android:layout_height="42dp"
+            android:background="@drawable/bg_btn_create_purple"
+            android:gravity="center"
+            android:text="Create"
+            android:textColor="@color/white"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:clickable="true"
+            android:focusable="true"/>
+    </LinearLayout>
+
+</LinearLayout>
+
+
+

@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_voice_sheet"
+    android:paddingStart="24dp"
+    android:paddingEnd="24dp"
+    android:paddingTop="20dp"
+    android:paddingBottom="28dp">
+
+    <!-- Top Row: Language Selector & Close Button -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="28dp">
+
+        <TextView
+            android:id="@+id/tv_voice_lang"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:text="English  ▼"
+            android:textColor="#9E9EA8"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:paddingTop="4dp"
+            android:paddingBottom="4dp"
+            android:paddingEnd="12dp"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <FrameLayout
+            android:id="@+id/btn_voice_close"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:background="@drawable/bg_circle_dark_grey"
+            android:clickable="true"
+            android:focusable="true">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="✕"
+                android:textColor="#B0B0BE"
+                android:textSize="15sp"
+                android:textStyle="bold"/>
+        </FrameLayout>
+    </RelativeLayout>
+
+    <!-- Timer Display: 00:07 / 05:00 -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:orientation="horizontal"
+        android:layout_marginBottom="28dp">
+
+        <TextView
+            android:id="@+id/tv_voice_timer_active"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="00:00"
+            android:textColor="@color/white"
+            android:textSize="32sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=" / 05:00"
+            android:textColor="#666675"
+            android:textSize="30sp"
+            android:textStyle="bold"/>
+    </LinearLayout>
+
+    <!-- Waveform View -->
+    <com.example.notesapp.view.VoiceRecordWaveformView
+        android:id="@+id/voice_waveform_view"
+        android:layout_width="match_parent"
+        android:layout_height="75dp"
+        android:layout_marginBottom="28dp"/>
+
+    <!-- Subtitle (Showing recognition state or live partial transcription) -->
+    <TextView
+        android:id="@+id/tv_voice_status_subtitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="Listening..."
+        android:textColor="#888896"
+        android:textSize="14sp"
+        android:maxLines="2"
+        android:ellipsize="end"
+        android:layout_marginBottom="32dp"/>
+
+    <!-- Bottom Buttons: Pause/Resume & Stop/Done -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <FrameLayout
+            android:id="@+id/btn_voice_pause"
+            android:layout_width="66dp"
+            android:layout_height="66dp"
+            android:background="@drawable/bg_circle_dark_grey_large"
+            android:layout_marginEnd="36dp"
+            android:clickable="true"
+            android:focusable="true">
+
+            <TextView
+                android:id="@+id/tv_pause_icon"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="II"
+                android:textColor="@color/white"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.05"/>
+        </FrameLayout>
+
+        <FrameLayout
+            android:id="@+id/btn_voice_stop"
+            android:layout_width="66dp"
+            android:layout_height="66dp"
+            android:background="@drawable/bg_circle_purple_large"
+            android:clickable="true"
+            android:focusable="true">
+
+            <View
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:layout_gravity="center"
+                android:background="@drawable/bg_stop_square_white"/>
+        </FrameLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

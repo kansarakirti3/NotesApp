@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_ai_dialog_card"
+    android:padding="24dp">
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🎬 YOUTUBE SMART SUMMARIZER"
+        android:textColor="#F472B6"
+        android:textSize="19sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="4dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="⚡ PASTE LINK FOR INSTANT KEY TAKEAWAYS"
+        android:textColor="#60A5FA"
+        android:textSize="11sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.05"
+        android:layout_marginBottom="18dp"/>
+
+    <!-- URL Input -->
+    <EditText
+        android:id="@+id/et_youtube_url"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:background="@drawable/bg_ai_content_box"
+        android:hint="https://www.youtube.com/watch?v=..."
+        android:textColorHint="#6B7280"
+        android:textColor="#FFFFFF"
+        android:paddingHorizontal="16dp"
+        android:textSize="15sp"
+        android:inputType="textUri"
+        android:layout_marginBottom="22dp"/>
+
+    <!-- Buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="end">
+
+        <TextView
+            android:id="@+id/btn_youtube_cancel"
+            android:layout_width="wrap_content"
+            android:layout_height="46dp"
+            android:gravity="center"
+            android:paddingHorizontal="20dp"
+            android:text="Cancel"
+            android:textColor="#9CA3AF"
+            android:textSize="15sp"
+            android:background="?attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true"
+            android:layout_marginEnd="12dp"/>
+
+        <TextView
+            android:id="@+id/btn_youtube_summarize"
+            android:layout_width="160dp"
+            android:layout_height="48dp"
+            android:gravity="center"
+            android:background="@drawable/bg_ai_button"
+            android:text="⚡ Summarize Now"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:clickable="true"
+            android:focusable="true"/>
+    </LinearLayout>
+</LinearLayout>

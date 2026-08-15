@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="340dp"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_dialog_rounded"
+    android:padding="28dp"
+    android:gravity="center_horizontal"
+    android:layout_gravity="center">
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/tv_pin_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Enter PIN"
+        android:textColor="@color/white"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <!-- Subtitle -->
+    <TextView
+        android:id="@+id/tv_pin_subtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Enter 4-digit PIN to unlock\nthis note"
+        android:textColor="@color/text_hint"
+        android:textSize="15sp"
+        android:gravity="center"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="24dp" />
+
+    <!-- 4 PIN Dot Indicators -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="16dp">
+
+        <TextView
+            android:id="@+id/unlock_dot_1"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/bg_pin_box_selected"
+            android:gravity="center"
+            android:textColor="@color/white"
+            android:textSize="26sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/unlock_dot_2"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/bg_pin_box_unselected"
+            android:gravity="center"
+            android:textColor="@color/white"
+            android:textSize="26sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/unlock_dot_3"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/bg_pin_box_unselected"
+            android:gravity="center"
+            android:textColor="@color/white"
+            android:textSize="26sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/unlock_dot_4"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/bg_pin_box_unselected"
+            android:gravity="center"
+            android:textColor="@color/white"
+            android:textSize="26sp"
+            android:textStyle="bold"/>
+    </LinearLayout>
+
+    <!-- Error Text Message -->
+    <TextView
+        android:id="@+id/tv_unlock_error"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Incorrect PIN. Try again."
+        android:textColor="#FF3B30"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp"
+        android:visibility="gone"/>
+
+    <!-- Numeric Keypad (1 to 9, 0, Backspace) -->
+    <GridLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:columnCount="3"
+        android:alignmentMode="alignMargins"
+        android:useDefaultMargins="true">
+
+        <TextView android:id="@+id/key_1" style="@style/PinKeypadButtonStyle" android:text="1"/>
+        <TextView android:id="@+id/key_2" style="@style/PinKeypadButtonStyle" android:text="2"/>
+        <TextView android:id="@+id/key_3" style="@style/PinKeypadButtonStyle" android:text="3"/>
+        <TextView android:id="@+id/key_4" style="@style/PinKeypadButtonStyle" android:text="4"/>
+        <TextView android:id="@+id/key_5" style="@style/PinKeypadButtonStyle" android:text="5"/>
+        <TextView android:id="@+id/key_6" style="@style/PinKeypadButtonStyle" android:text="6"/>
+        <TextView android:id="@+id/key_7" style="@style/PinKeypadButtonStyle" android:text="7"/>
+        <TextView android:id="@+id/key_8" style="@style/PinKeypadButtonStyle" android:text="8"/>
+        <TextView android:id="@+id/key_9" style="@style/PinKeypadButtonStyle" android:text="9"/>
+        <TextView android:id="@+id/key_empty" style="@style/PinKeypadButtonStyle" android:text=""/>
+        <TextView android:id="@+id/key_0" style="@style/PinKeypadButtonStyle" android:text="0"/>
+        <TextView android:id="@+id/key_backspace" style="@style/PinKeypadButtonStyle" android:text="⌫"/>
+    </GridLayout>
+
+    <!-- Cancel Button -->
+    <TextView
+        android:id="@+id/btn_cancel_unlock"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="CANCEL"
+        android:textColor="#A855F7"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:layout_marginTop="20dp"
+        android:paddingHorizontal="28dp"
+        android:paddingVertical="12dp"
+        android:clickable="true"
+        android:focusable="true"/>
+
+</LinearLayout>
+
+
+

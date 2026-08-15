@@ -1,0 +1,194 @@
+[
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\item_nav_folder.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\item_nav_folder.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\item_pinned_note_card.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\item_pinned_note_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\dialog_move_to_folder.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\dialog_move_to_folder.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\item_move_folder_row.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\item_move_folder_row.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\layout_dialog_audio_options.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\layout_dialog_audio_options.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\dialog_pdf_ready.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\dialog_pdf_ready.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\dialog_create_folder.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\dialog_create_folder.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\dialog_export_pdf.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\dialog_export_pdf.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\activity_add_edit_note.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\activity_add_edit_note.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\widget_note_list_item.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\widget_note_list_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\note_item.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\note_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\layout_bottom_sheet_more.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\layout_bottom_sheet_more.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\layout_add_note_bottom_sheet.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\layout_add_note_bottom_sheet.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\dialog_note_more_options.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\dialog_note_more_options.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\activity_recently_deleted.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\activity_recently_deleted.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\item_notebook.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\item_notebook.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\activity_settings.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\activity_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\layout_side_drawer.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\layout_side_drawer.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\item_all_note_row.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\item_all_note_row.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\layout_bottom_sheet_text_format.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\layout_bottom_sheet_text_format.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\layout_bottom_sheet_voice_record.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\layout_bottom_sheet_voice_record.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\todo_item.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\todo_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\activity_image_preview.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\activity_image_preview.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\layout_bottom_sheet_drawing.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\layout_bottom_sheet_drawing.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\layout_locked_success_toast.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\layout_locked_success_toast.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\widget_note.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\widget_note.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\dialog_lock_note.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\dialog_lock_note.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\dialog_ai_processing.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\dialog_ai_processing.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\activity_about.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\activity_about.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\dialog_delete_folder.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\dialog_delete_folder.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\layout_add_todo_sheet.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\layout_add_todo_sheet.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\activity_all_notes.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\activity_all_notes.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\bottom_sheet_notebooks.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\bottom_sheet_notebooks.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\dialog_folder_options.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\dialog_folder_options.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\dialog_ai_result.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\dialog_ai_result.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\dialog_saving_spinner.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\dialog_saving_spinner.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\dialog_drawing_color_picker.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\dialog_drawing_color_picker.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\activity_permission.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\activity_permission.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\activity_licenses.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\activity_licenses.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\dialog_sort_by.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\dialog_sort_by.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\dialog_unlock_note.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\dialog_unlock_note.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\bottom_sheet_share.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\bottom_sheet_share.xml"
+    },
+    {
+        "merged": "com.example.notesapp-mergeDebugResources-4:/layout/activity_about.xml",
+        "source": "com.example.notesapp-main-7:/layout/activity_about.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\item_home_folder_card.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\item_home_folder_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\layout_notebooks_sheet.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\layout_notebooks_sheet.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\dialog_youtube_import.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\dialog_youtube_import.xml"
+    },
+    {
+        "merged": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-mergeDebugResources-4:\\layout\\item_note.xml",
+        "source": "C:\\Users\\kansa\\.gradle\\daemon\\8.7\\com.example.notesapp-main-7:\\layout\\item_note.xml"
+    }
+]

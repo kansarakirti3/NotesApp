@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_bottom_sheet"
+    android:paddingTop="20dp"
+    android:paddingBottom="28dp"
+    android:paddingHorizontal="16dp">
+
+    <!-- Row 1: Tool Options (Pen, Marker, Eraser, Color, Undo) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="68dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:weightSum="5">
+
+        <!-- Pen Option (Selected by default) -->
+        <LinearLayout
+            android:id="@+id/btn_tool_pen"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:paddingVertical="6dp"
+            android:background="@drawable/bg_draw_tool_selected_pill"
+            android:clickable="true"
+            android:focusable="true">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/iv_tool_pen"
+                android:layout_width="26dp"
+                android:layout_height="26dp"
+                android:src="@drawable/ic_tool_pen" />
+
+            <TextView
+                android:id="@+id/tv_tool_pen"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pen"
+                android:textColor="#A855F7"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:layout_marginTop="4dp" />
+        </LinearLayout>
+
+        <!-- Marker Option -->
+        <LinearLayout
+            android:id="@+id/btn_tool_marker"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:paddingVertical="6dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?attr/selectableItemBackgroundBorderless">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/iv_tool_marker"
+                android:layout_width="26dp"
+                android:layout_height="26dp"
+                android:src="@drawable/ic_tool_marker" />
+
+            <TextView
+                android:id="@+id/tv_tool_marker"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Marker"
+                android:textColor="@color/white"
+                android:textSize="12sp"
+                android:layout_marginTop="4dp" />
+        </LinearLayout>
+
+        <!-- Eraser Option -->
+        <LinearLayout
+            android:id="@+id/btn_tool_eraser"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:paddingVertical="6dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?attr/selectableItemBackgroundBorderless">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/iv_tool_eraser"
+                android:layout_width="26dp"
+                android:layout_height="26dp"
+                android:src="@drawable/ic_tool_eraser" />
+
+            <TextView
+                android:id="@+id/tv_tool_eraser"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Eraser"
+                android:textColor="@color/white"
+                android:textSize="12sp"
+                android:layout_marginTop="4dp" />
+        </LinearLayout>
+
+        <!-- Color Palette Option -->
+        <LinearLayout
+            android:id="@+id/btn_tool_color"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:paddingVertical="6dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?attr/selectableItemBackgroundBorderless">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/iv_tool_color"
+                android:layout_width="26dp"
+                android:layout_height="26dp"
+                android:src="@drawable/ic_tool_color_palette"
+                app:tint="@color/text_hint" />
+
+            <TextView
+                android:id="@+id/tv_tool_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Color"
+                android:textColor="@color/white"
+                android:textSize="12sp"
+                android:layout_marginTop="4dp" />
+        </LinearLayout>
+
+        <!-- Undo Option -->
+        <LinearLayout
+            android:id="@+id/btn_tool_undo"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:paddingVertical="6dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?attr/selectableItemBackgroundBorderless">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/iv_tool_undo"
+                android:layout_width="26dp"
+                android:layout_height="26dp"
+                android:src="@drawable/ic_undo"
+                app:tint="@color/text_hint" />
+
+            <TextView
+                android:id="@+id/tv_tool_undo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Undo"
+                android:textColor="@color/white"
+                android:textSize="12sp"
+                android:layout_marginTop="4dp" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Row 2: Color Palette Circles (White, Red, Blue, Green, Yellow, Purple, Wheel) - Hidden by default -->
+    <HorizontalScrollView
+        android:id="@+id/layout_color_palette_row"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none"
+        android:visibility="gone"
+        android:layout_marginTop="12dp"
+        android:paddingVertical="4dp">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="4dp">
+
+            <!-- White Circle -->
+            <View
+                android:id="@+id/color_circle_white"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_marginHorizontal="7dp"
+                android:background="@drawable/bg_fmt_color_white_circle"
+                android:clickable="true"
+                android:focusable="true"/>
+
+            <!-- Red Circle -->
+            <View
+                android:id="@+id/color_circle_red"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_marginHorizontal="7dp"
+                android:background="@drawable/bg_fmt_color_yellow_circle"
+                android:backgroundTint="#FF3B30"
+                android:clickable="true"
+                android:focusable="true"/>
+
+            <!-- Blue Circle -->
+            <View
+                android:id="@+id/color_circle_blue"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_marginHorizontal="7dp"
+                android:background="@drawable/bg_fmt_color_yellow_circle"
+                android:backgroundTint="#0A84FF"
+                android:clickable="true"
+                android:focusable="true"/>
+
+            <!-- Green Circle -->
+            <View
+                android:id="@+id/color_circle_green"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_marginHorizontal="7dp"
+                android:background="@drawable/bg_fmt_color_yellow_circle"
+                android:backgroundTint="#30D158"
+                android:clickable="true"
+                android:focusable="true"/>
+
+            <!-- Yellow Circle -->
+            <View
+                android:id="@+id/color_circle_yellow"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_marginHorizontal="7dp"
+                android:background="@drawable/bg_fmt_color_yellow_circle"
+                android:backgroundTint="#FFD60A"
+                android:clickable="true"
+                android:focusable="true"/>
+
+            <!-- Purple Circle -->
+            <View
+                android:id="@+id/color_circle_purple"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_marginHorizontal="7dp"
+                android:background="@drawable/bg_fmt_color_yellow_circle"
+                android:backgroundTint="#A855F7"
+                android:clickable="true"
+                android:focusable="true"/>
+
+            <!-- Orange Circle -->
+            <View
+                android:id="@+id/color_circle_orange"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_marginHorizontal="7dp"
+                android:background="@drawable/bg_fmt_color_yellow_circle"
+                android:backgroundTint="#FF9500"
+                android:clickable="true"
+                android:focusable="true"/>
+
+
+            <!-- Color Wheel Icon Circle -->
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/color_circle_wheel"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_marginHorizontal="7dp"
+                android:src="@drawable/ic_tool_color_wheel"
+                android:clickable="true"
+                android:focusable="true"/>
+
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <!-- Row 3: Thin label, SeekBar, Thick label -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginTop="20dp"
+        android:paddingHorizontal="4dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Thin"
+            android:textColor="@color/text_hint"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <SeekBar
+            android:id="@+id/seekbar_thickness"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:max="100"
+            android:progress="35"
+            android:progressTint="#A855F7"
+            android:thumbTint="#A855F7"
+            android:progressBackgroundTint="#3A3A4A"
+            android:layout_marginHorizontal="12dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Thick"
+            android:textColor="@color/text_hint"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+</LinearLayout>
+
+
+
+
